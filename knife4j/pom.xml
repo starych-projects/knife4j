@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>com.github.xiaoymin</groupId>
     <artifactId>knife4j</artifactId>
-    <version>4.5.0</version>
+    <version>4.5.1-yh</version>
     <modules>
         <module>knife4j-core</module>
         <module>knife4j-dependencies</module>
@@ -49,7 +49,7 @@
         <knife4j-springdoc-openapi.version>1.7.0</knife4j-springdoc-openapi.version>
         <knife4j-swagger-models.version>1.6.6</knife4j-swagger-models.version>
 
-        <knife4j-springdoc-openapi-jakarta.version>2.3.0</knife4j-springdoc-openapi-jakarta.version>
+        <knife4j-springdoc-openapi-jakarta.version>2.8.9</knife4j-springdoc-openapi-jakarta.version>
         <knife4j-swagger-models-v3.version>2.2.19</knife4j-swagger-models-v3.version>
 
         <knife4j-servlet.version>3.1.0</knife4j-servlet.version>
@@ -81,14 +81,16 @@
         <url>git@gitee.com:xiaoym/knife4j.git</url>
     </scm>
     <distributionManagement>
-        <snapshotRepository>
-            <id>oss</id>
-            <url>https://oss.sonatype.org/content/repositories/snapshots/</url>
-        </snapshotRepository>
         <repository>
-            <id>oss</id>
-            <url>https://oss.sonatype.org/service/local/staging/deploy/maven2/</url>
+            <id>yanghe-releases</id>
+            <name>releases</name>
+            <url>http://192.192.17.69:8081/nexus/content/repositories/releases</url>
         </repository>
+        <snapshotRepository>
+            <id>yanghe-snapshots</id>
+            <name>snapshots</name>
+            <url>http://192.192.17.69:8081/nexus/content/repositories/snapshots</url>
+        </snapshotRepository>
     </distributionManagement>
 
     <dependencies>
@@ -111,17 +113,17 @@
             <dependency>
                 <groupId>com.github.xiaoymin</groupId>
                 <artifactId>knife4j-core</artifactId>
-                <version>4.5.0</version>
+                <version>4.5.1-yh</version>
             </dependency>
             <dependency>
                 <groupId>com.github.xiaoymin</groupId>
                 <artifactId>knife4j-openapi2-ui</artifactId>
-                <version>4.5.0</version>
+                <version>4.5.1-yh</version>
             </dependency>
             <dependency>
                 <groupId>com.github.xiaoymin</groupId>
                 <artifactId>knife4j-openapi3-ui</artifactId>
-                <version>4.5.0</version>
+                <version>4.5.1-yh</version>
             </dependency>
             <!-- https://mvnrepository.com/artifact/cn.hutool/hutool-all -->
             <dependency>
@@ -453,14 +455,16 @@
                 </plugins>
             </build>
             <distributionManagement>
-                <snapshotRepository>
-                    <id>oss</id>
-                    <url>https://oss.sonatype.org/content/repositories/snapshots/</url>
-                </snapshotRepository>
                 <repository>
-                    <id>oss</id>
-                    <url>https://oss.sonatype.org/service/local/staging/deploy/maven2/</url>
+                    <id>yanghe-releases</id>
+                    <name>releases</name>
+                    <url>http://192.192.17.69:8081/nexus/content/repositories/releases</url>
                 </repository>
+                <snapshotRepository>
+                    <id>yanghe-snapshots</id>
+                    <name>snapshots</name>
+                    <url>http://192.192.17.69:8081/nexus/content/repositories/snapshots</url>
+                </snapshotRepository>
             </distributionManagement>
         </profile>
     </profiles>

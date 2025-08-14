@@ -5,12 +5,12 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>3.0.4</version>
+        <version>3.5.4</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>com.github.xiaoymin</groupId>
     <artifactId>knife4j-insight</artifactId>
-    <version>2.0</version>
+    <version>4.5.1-yh</version>
     <name>knife4j-insight</name>
     <description>knife4j-desktop重构版本，更名为Knife4jInsight,基于Spring Boot重构,方便后期接入各种生态</description>
     <properties>
@@ -40,7 +40,7 @@
             <dependency>
                 <groupId>com.github.xiaoymin</groupId>
                 <artifactId>knife4j-dependencies</artifactId>
-                <version>4.2.0</version>
+                <version>4.5.1-yh</version>
                 <type>pom</type>
                 <scope>import</scope>
             </dependency>

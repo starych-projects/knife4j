@@ -5,7 +5,7 @@
     <parent>
         <artifactId>knife4j</artifactId>
         <groupId>com.github.xiaoymin</groupId>
-        <version>4.5.0</version>
+        <version>4.5.1-yh</version>
     </parent>
     <modelVersion>4.0.0</modelVersion>
     <artifactId>knife4j-dependencies</artifactId>
@@ -38,14 +38,16 @@
     <properties>
     </properties>
     <distributionManagement>
-        <snapshotRepository>
-            <id>oss</id>
-            <url>https://oss.sonatype.org/content/repositories/snapshots/</url>
-        </snapshotRepository>
         <repository>
-            <id>oss</id>
-            <url>https://oss.sonatype.org/service/local/staging/deploy/maven2/</url>
+            <id>yanghe-releases</id>
+            <name>releases</name>
+            <url>http://192.192.17.69:8081/nexus/content/repositories/releases</url>
         </repository>
+        <snapshotRepository>
+            <id>yanghe-snapshots</id>
+            <name>snapshots</name>
+            <url>http://192.192.17.69:8081/nexus/content/repositories/snapshots</url>
+        </snapshotRepository>
     </distributionManagement>
     <dependencyManagement>
         <dependencies>
@@ -75,56 +77,56 @@
             <dependency>
                 <groupId>com.github.xiaoymin</groupId>
                 <artifactId>knife4j-core</artifactId>
-                <version>4.5.0</version>
+                <version>4.5.1-yh</version>
             </dependency>
             <dependency>
                 <groupId>com.github.xiaoymin</groupId>
                 <artifactId>knife4j-openapi2-ui</artifactId>
-                <version>4.5.0</version>
+                <version>4.5.1-yh</version>
             </dependency>
             <dependency>
                 <groupId>com.github.xiaoymin</groupId>
                 <artifactId>knife4j-openapi3-ui</artifactId>
-                <version>4.5.0</version>
+                <version>4.5.1-yh</version>
             </dependency>
             <dependency>
                 <groupId>com.github.xiaoymin</groupId>
                 <artifactId>knife4j-openapi2-spring-boot-starter</artifactId>
-                <version>4.5.0</version>
+                <version>4.5.1-yh</version>
             </dependency>
             <dependency>
                 <groupId>com.github.xiaoymin</groupId>
                 <artifactId>knife4j-openapi3-spring-boot-starter</artifactId>
-                <version>4.5.0</version>
+                <version>4.5.1-yh</version>
             </dependency>
             <dependency>
                 <groupId>com.github.xiaoymin</groupId>
                 <artifactId>knife4j-openapi3-jakarta-spring-boot-starter</artifactId>
-                <version>4.5.0</version>
+                <version>4.5.1-yh</version>
             </dependency>
 
             <dependency>
                 <groupId>com.github.xiaoymin</groupId>
                 <artifactId>knife4j-aggregation-spring-boot-starter</artifactId>
-                <version>4.5.0</version>
+                <version>4.5.1-yh</version>
             </dependency>
 
             <dependency>
                 <groupId>com.github.xiaoymin</groupId>
                 <artifactId>knife4j-gateway-spring-boot-starter</artifactId>
-                <version>4.5.0</version>
+                <version>4.5.1-yh</version>
             </dependency>
 
             <dependency>
                 <groupId>com.github.xiaoymin</groupId>
                 <artifactId>knife4j-openapi3-webflux-spring-boot-starter</artifactId>
-                <version>4.5.0</version>
+                <version>4.5.1-yh</version>
             </dependency>
 
             <dependency>
                 <groupId>com.github.xiaoymin</groupId>
                 <artifactId>knife4j-openapi3-webflux-jakarta-spring-boot-starter</artifactId>
-                <version>4.5.0</version>
+                <version>4.5.1-yh</version>
             </dependency>
 
             <dependency>
@@ -298,14 +300,16 @@
                 </plugins>
             </build>
             <distributionManagement>
-                <snapshotRepository>
-                    <id>oss</id>
-                    <url>https://oss.sonatype.org/content/repositories/snapshots/</url>
-                </snapshotRepository>
                 <repository>
-                    <id>oss</id>
-                    <url>https://oss.sonatype.org/service/local/staging/deploy/maven2/</url>
+                    <id>yanghe-releases</id>
+                    <name>releases</name>
+                    <url>http://192.192.17.69:8081/nexus/content/repositories/releases</url>
                 </repository>
+                <snapshotRepository>
+                    <id>yanghe-snapshots</id>
+                    <name>snapshots</name>
+                    <url>http://192.192.17.69:8081/nexus/content/repositories/snapshots</url>
+                </snapshotRepository>
             </distributionManagement>
         </profile>
     </profiles>
