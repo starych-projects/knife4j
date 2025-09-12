@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>com.github.xiaoymin</groupId>
     <artifactId>knife4j</artifactId>
-    <version>4.5.1-yh</version>
+    <version>4.5.1-kl</version>
     <modules>
         <module>knife4j-core</module>
         <module>knife4j-dependencies</module>
@@ -113,17 +113,17 @@
             <dependency>
                 <groupId>com.github.xiaoymin</groupId>
                 <artifactId>knife4j-core</artifactId>
-                <version>4.5.1-yh</version>
+                <version>4.5.1-kl</version>
             </dependency>
             <dependency>
                 <groupId>com.github.xiaoymin</groupId>
                 <artifactId>knife4j-openapi2-ui</artifactId>
-                <version>4.5.1-yh</version>
+                <version>4.5.1-kl</version>
             </dependency>
             <dependency>
                 <groupId>com.github.xiaoymin</groupId>
                 <artifactId>knife4j-openapi3-ui</artifactId>
-                <version>4.5.1-yh</version>
+                <version>4.5.1-kl</version>
             </dependency>
             <!-- https://mvnrepository.com/artifact/cn.hutool/hutool-all -->
             <dependency>
@@ -455,16 +455,16 @@
                 </plugins>
             </build>
             <distributionManagement>
-                <repository>
-                    <id>yanghe-releases</id>
-                    <name>releases</name>
-                    <url>http://192.192.17.69:8081/nexus/content/repositories/releases</url>
-                </repository>
-                <snapshotRepository>
-                    <id>yanghe-snapshots</id>
-                    <name>snapshots</name>
-                    <url>http://192.192.17.69:8081/nexus/content/repositories/snapshots</url>
-                </snapshotRepository>
+<!--                <repository>-->
+<!--                    <id>yanghe-releases</id>-->
+<!--                    <name>releases</name>-->
+<!--                    <url>http://192.192.17.69:8081/nexus/content/repositories/releases</url>-->
+<!--                </repository>-->
+<!--                <snapshotRepository>-->
+<!--                    <id>yanghe-snapshots</id>-->
+<!--                    <name>snapshots</name>-->
+<!--                    <url>http://192.192.17.69:8081/nexus/content/repositories/snapshots</url>-->
+<!--                </snapshotRepository>-->
             </distributionManagement>
         </profile>
     </profiles>
